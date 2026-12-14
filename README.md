@@ -29,11 +29,8 @@ Créditos: 4 integralizáveis; Carga horária: 60 horas; Carga horária semanal 
 ### CONHECIMENTOS PRÉVIOS RECOMENDADOS:
 
 - Álgebra Linear;
-- Cálculo Diferencial e Integral;
 - Probabilidade e Estatística Aplicada à Engenharia;
-- Sinais e Sistemas para Engenharia;
-- Fundamentos de Processamento Digital de Sinais e Imagens;
-- Programação em Python.
+- Programação Básica em Python.
 
 
 ---
