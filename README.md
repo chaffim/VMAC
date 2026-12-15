@@ -41,11 +41,13 @@ Créditos: 4 integralizáveis; Carga horária: 60 horas; Carga horária semanal 
 
 
 ---
-[[ ↑ Topo ](#unb)]
-
 
 ### Detalhes sobre a oferta mais recente na UnB | FCTE:
 
 [VMAC - Wiki](https://github.com/chaffim/VMAC/wiki)
 
 [VMAC - Plano de Ensino 2026/02](https://github.com/chaffim/VMAC/blob/main/docs/Plano_de_Ensino_-_Topicos_Esp_Elet_-_VMAC_2026-02_-_Prof_Marcus_Chaffim.pdf)
+
+---
+
+[[ ↑ Topo ](#unb)]
