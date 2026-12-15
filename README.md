@@ -1,7 +1,7 @@
 ![UnB | FCTE | Engenharia Eletrônica](https://github.com/chaffim/unb/blob/main/logotipos/logoEngenhariaEletronicaFCTEkfg100px.png?raw=true)
 
 # VMAC
-**Visão de Máquina e Aprendizagem Computacional (VMAC)**
+**Visão de Máquina e Aprendizagem Computacional ([VMAC](https://github.com/chaffim/VMAC))**
 <br />
 
 *Disciplina Optativa de Graduação em Engenharia Eletrônica da Universidade de Brasília - UnB*
