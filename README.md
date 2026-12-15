@@ -1,3 +1,5 @@
+![UnB | FCTE | Engenharia Eletrônica](https://github.com/chaffim/unb/blob/main/logotipos/logoEngenhariaEletronicaFCTEkfg100px.png?raw=true)
+
 # VMAC
 **Visão de Máquina e Aprendizagem Computacional (VMAC)**
 <br />
@@ -8,7 +10,7 @@
 ---
 
 
-> **Prof. Marcus Chaffim** - UnB | FCTE | Engenharia Eletrônica | [Docentes](https://eletronica.unb.br/corpo-docente/)  
+> **Prof. Marcus Chaffim** - [UnB](https://www.unb.br/) | [FCTE](https://fcte.unb.br/) | [Engenharia Eletrônica](https://eletronica.unb.br/) | [SIGAA](https://sigaa.unb.br/sigaa/public/docente/portal.jsf?siape=1901903) | [GitHub](https://github.com/chaffim/unb)  
 
 >> LinkedIn -- [Marcus Chaffim](https://www.linkedin.com/in/chaffim/?locale=en-US)  
 >> Google Acadêmico -- [Prof. Marcus Chaffim](https://scholar.google.com.br/citations?user=Dp-Z0gcAAAAJ&hl=pt-BR)  
