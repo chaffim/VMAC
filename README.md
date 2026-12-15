@@ -27,11 +27,12 @@
 
 Créditos: 4 integralizáveis; Carga horária: 60 horas; Carga horária semanal prevista: 8 horas (4 horas de atividades teórico-práticas presenciais; 4 horas de estudo dirigido).
 
-### CONHECIMENTOS PRÉVIOS RECOMENDADOS:
+### CONHECIMENTOS PRÉVIOS RECOMENDADOS (PRÉ-REQUISITOS PLANEJADOS PARA A DISCIPLINA COMO OPTATIVA REGULAR):
+- MAT0031 – Introdução à Álgebra Linear;
+- FGA0157 – Probabilidade e Estatística Aplicadas à Engenharia;
+- CIC0004 – Algoritmos e Programação de Computadores.
 
-- Álgebra Linear;
-- Probabilidade e Estatística Aplicada à Engenharia;
-- Programação Básica em Python.
+*Pré-requisitos aprovados na 50ª Reunião do Colegiado do Curso de Engenharia Eletrônica da Faculdade de Ciências e Tecnologias em Engenharia (FCTE/UnB).*
 
 
 ---
