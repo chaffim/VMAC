@@ -26,8 +26,6 @@
 
 **Tema: VISÃO DE MÁQUINA E APRENDIZAGEM COMPUTACIONAL (VMAC)**
 
-[SIGAA - Disciplinas do Docente](https://sigaa.unb.br/sigaa/public/docente/disciplinas.jsf?siape=1901903)
-
 Créditos: 4 integralizáveis; Carga horária: 60 horas; Carga horária semanal prevista: 8 horas (4 horas de atividades teórico-práticas presenciais; 4 horas de estudo dirigido).
 
 ### CONHECIMENTOS PRÉVIOS RECOMENDADOS:
@@ -38,7 +36,6 @@ Créditos: 4 integralizáveis; Carga horária: 60 horas; Carga horária semanal 
 - CIC0004 – Algoritmos e Programação de Computadores.
 
 *Pré-requisitos aprovados na 50ª Reunião do Colegiado do Curso de Engenharia Eletrônica da Faculdade de Ciências e Tecnologias em Engenharia (FCTE/UnB).*
-
 
 ---
 
